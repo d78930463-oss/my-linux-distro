@@ -1,0 +1,4 @@
+LiteSur-*.iso
+LiteSur-*.iso.sha256
+build.log
+*.squashfs
